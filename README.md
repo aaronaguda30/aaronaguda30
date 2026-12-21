@@ -10,7 +10,7 @@
 ## 🌱 Open source
 - [heyisland #17](https://github.com/kalyanram003/heyisland/pull/17): mute and volume settings for a Linux voice assistant (merged)
 - [fullstack-audit-skill #45](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/45): smarter `.env` file detection in a security audit tool (merged)
-- [autoxgb #309](https://github.com/esploro-group/autoxgb/pull/309): keep the sign of target correlations in dataset diagnostics (in review)
+- [autoxgb #309](https://github.com/esploro-group/autoxgb/pull/309): keep the sign of target correlations in dataset diagnostics (merged)
 
 ## 🎬 Animation
 - Cinematic Roblox animated stories and cutscenes, made with Roblox Studio and Blender
